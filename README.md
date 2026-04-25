@@ -1,5 +1,27 @@
-# Vue 3 + Vite
+# Regio Napolitana 🍕
 
-This template should help get you started developing with Vue 3 in Vite. The template uses Vue 3 `<script setup>` SFCs, check out the [script setup docs](https://v3.vuejs.org/api/sfc-script-setup.html#sfc-script-setup) to learn more.
+Sitio web de pizzería artesanal. Vue 3 + Vite + Tailwind CSS v4 + shadcn-vue.
 
-Learn more about IDE Support for Vue in the [Vue Docs Scaling up Guide](https://vuejs.org/guide/scaling-up/tooling.html#ide-support).
+## Requisitos
+
+- **Node.js** v18 o superior → https://nodejs.org
+
+## Instalación
+
+```bash
+# 1. Instalar dependencias
+npm install
+
+# 2. Correr en desarrollo
+npm run dev
+```
+
+Abre http://localhost:5173 en tu navegador.
+
+## Build para producción
+
+```bash
+npm run build
+```
+
+Los archivos listos para subir quedan en la carpeta `dist/`.
